@@ -1,0 +1,6 @@
+# Ignore the Firebase service account key file
+block-pop-party-firebase-adminsdk-fbsvc-2831b9354a.json
+
+# Optionally ignore environment files if used for secrets
+.env
+test.py
